@@ -236,13 +236,9 @@ matplotlib.use('Agg')
 4. به شاخه Push کنید (`git push origin feature/AmazingFeature`)
 5. یک Pull Request باز کنید
 
-## 📄 مجوز
-
-این پروژه تحت مجوز MIT منتشر شده است. برای جزئیات بیشتر فایل `LICENSE` را ببینید.
-
 ## 👤 نویسنده
 
-- **نام شما** - [GitHub](https://github.com/YOUR_USERNAME)
+- **حنانه قاسمیا** - [GitHub](https://github.com/YOUR_USERNAME)
 
 ## 🙏 تشکر
 
